@@ -23,4 +23,5 @@ cabal.project.local~
 .ghc.environment.*
 *.exe
 input.txt
-sampleInput.txt
+sampleInput*.txt
+main
