@@ -16,9 +16,9 @@ fn part1(path: &str) -> u32 {
         let id_count = id_map.entry(line).or_insert(0);
         *id_count += 1;
     }
-    let mut test = id_map.into_iter().collect::<Vec<_>>();
-    test.sort_by(|x,y| y.1.cmp(&x.1));
-    let result = test[0..3].into_iter().map(|x| x.0).product();
+    let mut vector = id_map.into_iter().collect::<Vec<_>>();
+    vector.sort_by(|x,y| y.1.cmp(&x.1));
+    let result = vector[0..3].into_iter().map(|x| x.0).product();
     result
 }
 
@@ -29,8 +29,8 @@ fn part2(path: &str) -> u32 {
         let id_count = id_map.entry(line).or_insert(0);
         *id_count += 1;
     }
-    let mut test = id_map.into_iter().collect::<Vec<_>>();
-    test.sort_by(|x,y| x.1.cmp(&y.1));
-    let result = test[0..3].into_iter().map(|x| x.0).product();
+    let mut vector = id_map.into_iter().collect::<Vec<_>>();
+    vector.sort_by(|x,y| x.1.cmp(&y.1));
+    let result = vector[0..3].into_iter().map(|x| x.0).product();
     result
 }
